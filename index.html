@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="医療機器、AI、ロボットに関心を持つ技術系学生のプロフィールと制作・研究実績。">
+  <title>技術系学生プロフィール | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="トップへ"><span class="brand-mark" aria-hidden="true">P</span> PORTFOLIO</a>
+      <nav aria-label="メインナビゲーション">
+        <a href="#profile">プロフィール</a>
+        <a href="#interests">興味・関心</a>
+        <a href="#works">制作・研究</a>
+        <a href="#contact">連絡先</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="line"></span> STUDENT PORTFOLIO</p>
+          <p class="name">氏名を入力</p>
+          <h1 id="hero-title">技術で、<br><span>新しい可能性を。</span></h1>
+          <p class="intro">医療機器、AI、ロボットに関心を持つ技術系学生です。制御技術の学習やものづくりを通じて、人の役に立つ技術を考えています。</p>
+          <a class="button" href="#works">制作・研究を見る <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 440 380" role="presentation">
+            <defs>
+              <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a8c9ee" stroke-width=".7"/></pattern>
+              <linearGradient id="core" x2="1" y2="1"><stop stop-color="#61b8ff"/><stop offset="1" stop-color="#2355c6"/></linearGradient>
+            </defs>
+            <rect width="440" height="380" fill="url(#grid)"/>
+            <g fill="none" stroke="#6da2e1" stroke-width="1.2">
+              <circle cx="220" cy="190" r="128"/><circle cx="220" cy="190" r="105" stroke-dasharray="4 5"/>
+              <ellipse cx="220" cy="190" rx="174" ry="55" transform="rotate(-30 220 190)"/>
+              <ellipse cx="220" cy="190" rx="174" ry="55" transform="rotate(30 220 190)"/>
+              <path d="M48 190H392M220 27V353" stroke-dasharray="3 6"/>
+            </g>
+            <g stroke="#3266bd" stroke-width="1.5" stroke-linejoin="round">
+              <path d="M220 103 296 146 220 190 144 146Z" fill="#c5e1ff"/>
+              <path d="M144 146 220 190 220 276 144 232Z" fill="#75b6f5"/>
+              <path d="M220 190 296 146 296 232 220 276Z" fill="url(#core)"/>
+              <g fill="none" stroke="#e8f5ff"><path d="M165 158 201 179V243L165 222Z"/><path d="M238 201 278 178V220L238 244Z"/><path d="M170 146 220 118 270 146 220 174Z"/></g>
+            </g>
+            <g fill="#2466d2"><circle cx="94" cy="116" r="5"/><circle cx="344" cy="263" r="5"/><circle cx="322" cy="100" r="4"/><circle cx="112" cy="274" r="4"/></g>
+          </svg>
+          <div class="art-caption"><span>FIG. 01</span> ENGINEERING CONCEPT</div>
+        </div>
+      </div>
+    </section>
+    <section class="section container" id="profile" aria-labelledby="profile-title">
+      <p class="eyebrow">01 / ABOUT</p>
+      <h2 id="profile-title">プロフィール</h2>
+      <p class="section-lead">学びの背景と、これから深めたい分野。</p>
+      <dl class="profile-list">
+        <div><dt>大学・学部・学科</dt><dd>大学名・学部・学科を入力</dd></div>
+        <div><dt>学んでいる分野</dt><dd>制御工学、組み込みシステムなど（実際の学習内容に合わせて編集）</dd></div>
+        <div><dt>興味のある分野</dt><dd>医療機器、AI・IT、ロボット、エンターテインメント技術</dd></div>
+      </dl>
+    </section>
+    <section class="tinted" id="interests" aria-labelledby="interests-title">
+      <div class="section container">
+        <p class="eyebrow">02 / INTERESTS</p>
+        <h2 id="interests-title">興味・関心</h2>
+        <p class="section-lead">技術が生活や体験にどうつながるかに注目しています。</p>
+        <div class="interest-grid">
+          <article><span class="index">01</span><h3>医療機器</h3><p>計測や制御の技術を、医療現場を支える機器に生かす可能性に関心があります。</p></article>
+          <article><span class="index">02</span><h3>AI・IT</h3><p>情報を分析し、利用者の判断や作業を支援する仕組みに興味があります。</p></article>
+          <article><span class="index">03</span><h3>ロボット・組み込み</h3><p>センサーと制御プログラムを組み合わせ、機械を意図した通りに動かす技術を学びたいです。</p></article>
+          <article><span class="index">04</span><h3>エンターテインメント</h3><p>技術によって、より自然で没入感のある体験を生み出すことに関心があります。</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section container" id="works" aria-labelledby="works-title">
+      <p class="eyebrow">03 / PROJECTS</p>
+      <h2 id="works-title">制作・研究実績</h2>
+      <p class="section-lead">取り組みの概要を紹介します。図は説明用の概念図です。</p>
+      <div class="work-list">
+        <article class="work">
+          <div class="diagram">
+            <svg viewBox="0 0 240 150" role="img" aria-label="台車上の振子の概念図">
+              <path class="base" d="M20 125H220"/><rect class="shape" x="75" y="94" width="90" height="23" rx="5"/>
+              <circle class="wheel" cx="91" cy="120" r="8"/><circle class="wheel" cx="149" cy="120" r="8"/>
+              <path class="rod" d="M120 94 145 28"/><circle class="wheel" cx="120" cy="94" r="5"/><circle class="shape" cx="145" cy="28" r="9"/>
+              <path class="base" d="M45 137H195m-150 0 8-5m-8 5 8 5m142-5-8-5m8 5-8 5"/>
+            </svg>
+            <span>概念図 / PENDULUM</span>
+          </div>
+          <div><p class="tag">制御・ロボット</p><h3>倒立振子ロボット</h3><p>振子の傾きを検出し、台車の動きを調整して倒れないようにする仕組みです。制御の考え方や安定化に向けた工夫を紹介できます。</p></div>
+        </article>
+        <article class="work">
+          <div class="diagram">
+            <svg viewBox="0 0 240 150" role="img" aria-label="PWMのパルス波形の概念図">
+              <path class="base" d="M22 120H218M30 130V20"/>
+              <path class="rod" d="M30 105H48V40H76V105H102V40H130V105H156V40H184V105H215"/>
+              <path class="base" d="M48 28H76m-28 0 5-4m-5 4 5 4m23-4-5-4m5 4-5 4"/>
+            </svg>
+            <span>概念図 / PWM</span>
+          </div>
+          <div><p class="tag">Arduino・組み込み</p><h3>Arduinoを使ったPWM制御</h3><p>信号をオンにする時間の割合を変え、モーターの速度や光の明るさを調整する方法を扱います。実際に使用した部品や測定結果を追加できます。</p></div>
+        </article>
+        <article class="work">
+          <div class="diagram">
+            <svg viewBox="0 0 240 150" role="img" aria-label="スマートグラスの概念図">
+              <path class="rod" d="M22 55 42 46H198L218 55M104 69Q120 58 136 69"/>
+              <path class="shape" d="M43 56H103L107 83Q103 101 78 101H63Q45 97 43 80Z M137 56H197L195 80Q193 97 175 101H160Q137 101 133 83Z"/>
+              <path class="base" d="M153 72H183M153 80H175M120 38V23m-7 8 7-8 7 8"/>
+            </svg>
+            <span>概念図 / SMART GLASSES</span>
+          </div>
+          <div><p class="tag">AI・ウェアラブル / 構想</p><h3>AIスマートグラスの開発構想</h3><p>視界に関連する情報をAIで整理し、必要な場面で提示する眼鏡型デバイスの構想です。利用場面や表示方法、実現に向けた課題を検討する題材です。</p></div>
+        </article>
+      </div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container section">
+        <p class="eyebrow">04 / CONTACT</p>
+        <h2 id="contact-title">連絡先</h2>
+        <p>制作物や技術への取り組みは GitHub でもご覧いただけます。</p>
+        <a class="button" href="https://github.com/sswk382">GitHub を見る <span aria-hidden="true">↗</span></a>
+        <!-- メールを公開する場合のみ、次の例を編集して有効にしてください。
+        <p><a href="mailto:your-address@example.com">メールで連絡する</a></p>
+        -->
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><span>PORTFOLIO</span><a href="#top">ページ上部へ ↑</a></div></footer>
+</body>
+</html>
+
